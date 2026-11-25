@@ -18,13 +18,13 @@ organizations:
     url: https://www.anu.edu.au/
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research interests include video understanding and generation, agentic and embodied AI as well as web development.
+bio: "His research interests include human motion generation, 3D assembly, and video understanding."
 
 # Interests to show in About widget
 interests:
-  - Agentic AI
-  - Embodied AI
-  - Web Development
+  - Human Motion Generation
+  - 3D Assembly
+  - Video Understanding
 
 # Education to show in About widget
 education:
@@ -79,4 +79,4 @@ email: davidbill@outlook.com
 highlight_name: true
 ---
 
-He is currently a final-year Ph.D. student in the [Research School of Computing](https://comp.anu.edu.au/), [The Australian National University](https://www.anu.edu.au/). On the one hand, he is interested in many deep learning topics, particularly video understanding and generation. On the other hand, he is an active full-stack web developer. He is currently doing a research project supervised by [Professor Stephen Gould](https://users.cecs.anu.edu.au/~sgould/), [Dr. Anoop Cherian](https://users.cecs.anu.edu.au/~cherian/), [Dr. Yizhak Ben-Shabat](https://www.itzikbs.com/), and [Dr. Cristian Rodriguez](https://crodriguezo.github.io/). Before that, in 2021, he received his bachelor's degree in Advanced Computing (honours) and Computer Science and Technology from [The Australian National University](https://www.anu.edu.au/) and [Shandong University](http://www.wh.sdu.edu.cn/) respectively.
+Jiahao Zhang is a PhD candidate in the [Research School of Computing](https://comp.anu.edu.au/) at the [Australian National University](https://www.anu.edu.au/). His research interests include human motion generation, 3D assembly, and video understanding. He has interned at Metacognition AI, Mitsubishi Electric Research Laboratories (MERL), and Roblox. His doctoral research is supervised by [Professor Stephen Gould](https://users.cecs.anu.edu.au/~sgould/), [Dr. Anoop Cherian](https://users.cecs.anu.edu.au/~cherian/), [Dr. Yizhak Ben-Shabat](https://www.itzikbs.com/), and [Dr. Cristian Rodriguez](https://crodriguezo.github.io/). In 2021, he received a Bachelor of Advanced Computing (Honours) from the [Australian National University](https://www.anu.edu.au/) and a Bachelor of Computer Science and Technology from [Shandong University](http://www.wh.sdu.edu.cn/).

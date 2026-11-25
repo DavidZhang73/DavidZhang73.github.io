@@ -81,13 +81,20 @@ sections:
       #   Leave `date_end` empty if it's your current employer.
       #   Begin multi-line descriptions with YAML's `|2-` multi-line prefix.
       items:
+        - title: Senior Machine Learning Engineer
+          company: Roblox
+          company_url: "https://www.roblox.com/"
+          company_logo: roblox
+          location: San Mateo, USA
+          date_start: "2026-12-08"
+          description: "This role focuses on developing models for real-time, interactive human motion generation in games."
         - title: Research Intern
           company: MetacognitionAI
           company_url: "https://metacognitionai.com/"
           company_logo: metacognitionai
           location: Australia (Remote)
           date_start: "2026-07-20"
-          date_end: "2026-10-20"
+          date_end: "2026-11-20"
           description: >-
             Studied compressible, composable KVCache memory for LLMs, agents, and VLAs; formulated the problem, designed experiments, validated prototypes, and implemented context composition, occupancy measurement, and visualization.
         - title: Research Intern

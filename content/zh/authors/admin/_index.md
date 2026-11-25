@@ -10,7 +10,7 @@ last_name: Zhang
 superuser: true
 
 # Role/position/tagline
-role: 博士研究生
+role: 博士候选人
 
 # Organizations/Affiliations to show in About widget
 organizations:
@@ -18,13 +18,13 @@ organizations:
     url: https://www.anu.edu.au/
 
 # Short bio (displayed in user profile at end of posts)
-bio: 研究方向：视频理解与生成，代理与具身人工智能以及网页开发。
+bio: "研究方向：人体动作生成、三维装配和视频理解。"
 
 # Interests to show in About widget
 interests:
-  - Agentic AI
-  - 具身智能
-  - 网页开发
+  - 人体动作生成
+  - 三维装配
+  - 视频理解
 
 # Education to show in About widget
 education:
@@ -79,4 +79,4 @@ email: davidbill@outlook.com
 highlight_name: true
 ---
 
-他是[澳大利亚国立大学](https://www.anu.edu.au/)计算机科学研究学院的四年级博士研究生。他对众多深度学习主题都有浓厚的兴趣，特别是在视频理解与生成领域。同时，他还是一名活跃的全栈网站开发人员。目前，他正在进行一个由[Stephen Gould 教授](https://users.cecs.anu.edu.au/~sgould/)、[Anoop Cherian 博士](https://users.cecs.anu.edu.au/~cherian/)、[Yizhak Ben-Shabat 博士](https://www.itzikbs.com/)和[Cristian Rodriguez 博士](https://crodriguezo.github.io/)指导的研究项目。在此之前，他于 2021 年分别从[澳大利亚国立大学](https://www.anu.edu.au/)和[山东大学](http://www.wh.sdu.edu.cn/)获得了高级计算（荣誉）学士学位和计算机科学与技术学士学位。
+张家豪是[澳大利亚国立大学](https://www.anu.edu.au/)计算机科学研究学院的博士候选人，研究方向包括人体动作生成、三维装配和视频理解。他曾在 Metacognition AI、三菱电机研究实验室（MERL）和 Roblox 实习。他的博士研究由 [Stephen Gould 教授](https://users.cecs.anu.edu.au/~sgould/)、[Anoop Cherian 博士](https://users.cecs.anu.edu.au/~cherian/)、[Yizhak Ben-Shabat 博士](https://www.itzikbs.com/)和 [Cristian Rodriguez 博士](https://crodriguezo.github.io/)共同指导。2021 年，他分别获得[澳大利亚国立大学](https://www.anu.edu.au/)的高级计算（荣誉）学士学位和[山东大学](http://www.wh.sdu.edu.cn/)的计算机科学与技术学士学位。

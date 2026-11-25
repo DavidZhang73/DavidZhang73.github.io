@@ -81,13 +81,20 @@ sections:
       #   Leave `date_end` empty if it's your current employer.
       #   Begin multi-line descriptions with YAML's `|2-` multi-line prefix.
       items:
+        - title: 高级机器学习工程师
+          company: Roblox
+          company_url: "https://www.roblox.com/"
+          company_logo: roblox
+          location: 圣马特奥，美国
+          date_start: "2026-12-08"
+          description: "研究面向游戏的实时交互式人体动作生成。"
         - title: 研究实习生
           company: MetacognitionAI
           company_url: "https://metacognitionai.com/"
           company_logo: metacognitionai
           location: 澳大利亚（远程）
           date_start: "2026-07-20"
-          date_end: "2026-10-20"
+          date_end: "2026-11-20"
           description: >-
             研究面向 LLM、Agent 与 VLA 基于 KVCache 的记忆表示，探索其可压缩与可组合性质；负责问题定义、方案设计、实验与原型验证，并实现上下文组合、KVCache 占用测量及可视化。
         - title: 研究实习生
@@ -109,7 +116,7 @@ sections:
           description: >-
             作为第一作者端到端主导 *RoMo* 项目，从约 14 年时长的原始视频中构建 82 万余条、1,237 余小时的文本到 3D 人体动作生成数据；设计包含 54 个类别和 2,065 个子类别的三级语义体系，成果发表于 CVPR 2026。设计并独立开发跨近百台服务器的分布式任务编排平台 *ProjectMay*，将原预计约 3 个月的数据处理流程缩短至约 2 周，并在公司内部继续支撑后续 *RoMo Hands* 研究。参与开发 *Motion Toolbox*，支持人体动作数据处理、质量评估与可视化，服务 *RoMo* 数据构建、分析与模型评测。
 
-        - title: Teaching Assistant
+        - title: 教学助理
           company: The Australian National University
           company_url: "https://www.anu.edu.au/"
           company_logo: anu
@@ -119,7 +126,7 @@ sections:
           description: >-
             我是[COMP8536 - Advanced Topics in Deep Learning for Computer Vision](https://programsandcourses.anu.edu.au/2024/course/comp8536)的助教。
 
-        - title: Teaching Assistant
+        - title: 教学助理
           company: The Australian National University
           company_url: "https://www.anu.edu.au/"
           company_logo: anu
@@ -129,7 +136,7 @@ sections:
           description: >-
             我是[COMP4528/COMP6528 - Computer Vision](https://programsandcourses.anu.edu.au/2024/course/COMP4528)的助教。
 
-        - title: Teaching Assistant
+        - title: 教学助理
           company: The Australian National University
           company_url: "https://www.anu.edu.au/"
           company_logo: anu
@@ -139,7 +146,7 @@ sections:
           description: >-
             我是[COMP2420/COMP6420 - Introduction to Data Management, Analysis and Security](https://programsandcourses.anu.edu.au/course/comp2420)的助教。
 
-        - title: Teaching Assistant
+        - title: 教学助理
           company: The Australian National University
           company_url: "https://www.anu.edu.au/"
           company_logo: anu
@@ -149,7 +156,7 @@ sections:
           description: >-
             我是[COMP3670/COMP6670 - Introduction to Machine Learning](https://programsandcourses.anu.edu.au/2019/course/comp3670)和[COMP4650 - Document Analysis](https://programsandcourses.anu.edu.au/2023/course/COMP4650)的助教。
 
-        - title: Research Assistant
+        - title: 科研助理
           company: The Australian National University
           company_url: "https://www.anu.edu.au/"
           company_logo: anu
