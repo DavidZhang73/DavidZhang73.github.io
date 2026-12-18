@@ -10,28 +10,28 @@ last_name: Zhang
 superuser: true
 
 # Role/position/tagline
-role: Ph.D. Candidate
+role: Senior Machine Learning Engineer
 
 # Organizations/Affiliations to show in About widget
 organizations:
-  - name: The Australian National University
-    url: https://www.anu.edu.au/
+  - name: Roblox
+    url: https://www.roblox.com/
 
 # Short bio (displayed in user profile at end of posts)
-bio: "His research interests include human motion generation, 3D assembly, and video understanding."
+bio: "Senior Machine Learning Engineer at Roblox. Research interests include human motion generation, humanoid robotics, and 3D assembly."
 
 # Interests to show in About widget
 interests:
   - Human Motion Generation
+  - Humanoid Robotics
   - 3D Assembly
-  - Video Understanding
 
 # Education to show in About widget
 education:
   courses:
     - course: Ph.D. of Computer Science
       institution: The Australian National University
-      year: 2022 - 2026
+      year: 2022 - 2027
     - course: Bachelor of Advanced Computing (Honours)
       institution: The Australian National University
       year: 2019 - 2021
@@ -79,4 +79,6 @@ email: davidbill@outlook.com
 highlight_name: true
 ---
 
-Jiahao Zhang is a PhD candidate in the [Research School of Computing](https://comp.anu.edu.au/) at the [Australian National University](https://www.anu.edu.au/). His research interests include human motion generation, 3D assembly, and video understanding. He has interned at Metacognition AI, Mitsubishi Electric Research Laboratories (MERL), and Roblox. His doctoral research is supervised by [Professor Stephen Gould](https://users.cecs.anu.edu.au/~sgould/), [Dr. Anoop Cherian](https://users.cecs.anu.edu.au/~cherian/), [Dr. Yizhak Ben-Shabat](https://www.itzikbs.com/), and [Dr. Cristian Rodriguez](https://crodriguezo.github.io/). In 2021, he received a Bachelor of Advanced Computing (Honours) from the [Australian National University](https://www.anu.edu.au/) and a Bachelor of Computer Science and Technology from [Shandong University](http://www.wh.sdu.edu.cn/).
+Jiahao Zhang is a Senior Machine Learning Engineer at [Roblox](https://www.roblox.com/), where he works on real-time, interactive human motion generation for games. His research interests include human motion generation, humanoid robotics, and 3D assembly.
+
+He received his PhD in Computer Science from the [Australian National University](https://www.anu.edu.au/) in 2027, where he was supervised by [Stephen Gould](https://users.cecs.anu.edu.au/~sgould/), [Anoop Cherian](https://users.cecs.anu.edu.au/~cherian/), [Yizhak Ben-Shabat](https://www.itzikbs.com/), and [Cristian Rodriguez](https://crodriguezo.github.io/). He previously interned at Metacognition AI, Mitsubishi Electric Research Laboratories (MERL), and Roblox. In 2021, he earned a Bachelor of Advanced Computing (Honours) from the Australian National University and a Bachelor of Computer Science and Technology from [Shandong University](http://www.wh.sdu.edu.cn/).

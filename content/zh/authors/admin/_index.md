@@ -10,28 +10,28 @@ last_name: Zhang
 superuser: true
 
 # Role/position/tagline
-role: 博士候选人
+role: 高级机器学习工程师
 
 # Organizations/Affiliations to show in About widget
 organizations:
-  - name: 澳大利亚国立大学
-    url: https://www.anu.edu.au/
+  - name: Roblox
+    url: https://www.roblox.com/
 
 # Short bio (displayed in user profile at end of posts)
-bio: "研究方向：人体动作生成、三维装配和视频理解。"
+bio: "Roblox 高级机器学习工程师，研究兴趣包括人体动作生成、人形机器人和三维装配。"
 
 # Interests to show in About widget
 interests:
   - 人体动作生成
+  - 人形机器人
   - 三维装配
-  - 视频理解
 
 # Education to show in About widget
 education:
   courses:
     - course: 计算机科学博士
       institution: 澳大利亚国立大学
-      year: 2022 - 2026
+      year: 2022 - 2027
     - course: 高级计算(荣誉学位)
       institution: 澳大利亚国立大学
       year: 2019 - 2021
@@ -79,4 +79,6 @@ email: davidbill@outlook.com
 highlight_name: true
 ---
 
-张家豪是[澳大利亚国立大学](https://www.anu.edu.au/)计算机科学研究学院的博士候选人，研究方向包括人体动作生成、三维装配和视频理解。他曾在 Metacognition AI、三菱电机研究实验室（MERL）和 Roblox 实习。他的博士研究由 [Stephen Gould 教授](https://users.cecs.anu.edu.au/~sgould/)、[Anoop Cherian 博士](https://users.cecs.anu.edu.au/~cherian/)、[Yizhak Ben-Shabat 博士](https://www.itzikbs.com/)和 [Cristian Rodriguez 博士](https://crodriguezo.github.io/)共同指导。2021 年，他分别获得[澳大利亚国立大学](https://www.anu.edu.au/)的高级计算（荣誉）学士学位和[山东大学](http://www.wh.sdu.edu.cn/)的计算机科学与技术学士学位。
+张家豪现任 [Roblox](https://www.roblox.com/) 高级机器学习工程师，研究面向游戏的实时交互式人体动作生成。他的研究兴趣包括人体动作生成、人形机器人和三维装配。
+
+2027 年，他获得[澳大利亚国立大学](https://www.anu.edu.au/)计算机科学博士学位，导师为 [Stephen Gould](https://users.cecs.anu.edu.au/~sgould/)、[Anoop Cherian](https://users.cecs.anu.edu.au/~cherian/)、[Yizhak Ben-Shabat](https://www.itzikbs.com/) 和 [Cristian Rodriguez](https://crodriguezo.github.io/)。他曾在 Metacognition AI、三菱电机研究实验室（MERL）和 Roblox 实习。2021 年，他获得澳大利亚国立大学高级计算（荣誉）学士学位及[山东大学](http://www.wh.sdu.edu.cn/)计算机科学与技术学士学位。
